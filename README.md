@@ -4,11 +4,11 @@
   <strong>A C++ console game powered by finite-state automata and word-search algorithms.</strong>
 </p>
 
-<p align="center">
-  ![Language](https://img.shields.io/badge/Language-C%2B%2B-blue?style=for-the-badge&logo=cplusplus&logoColor=white)
-  ![Project](https://img.shields.io/badge/Project-Game_Development-purple?style=for-the-badge)
-  ![Paradigm](https://img.shields.io/badge/Concepts-Algorithms-orange?style=for-the-badge)
-</p>
+## 🛠️ Built With
+
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Algorithms](https://img.shields.io/badge/Algorithms-FF9800?style=for-the-badge)
+![Data Structures](https://img.shields.io/badge/Data_Structures-673AB7?style=for-the-badge)
 
 ---
 
